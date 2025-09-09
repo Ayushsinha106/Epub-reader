@@ -1,0 +1,111 @@
+    body {
+        margin: 0;
+        font-family: "Merriweather", Georgia, serif;
+        background: #0f1113;
+        color: #e6e6e6;
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+    }
+
+    header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background: #1a1d21;
+        z-index: 1000;
+        transition: transform 0.3s ease;
+    }
+
+    #viewer {
+        max-width: 700px;
+        margin: 0 auto;
+        padding: 20px;
+        line-height: 1.7;
+        font-size: 1.1rem;
+        /* no overflow-y here */
+        margin-top: 140px;
+        /* adjust to your header’s height */
+        background-color: #0f1113;
+    }
+
+    /* header {
+        background: #1a1d21;
+        padding: 12px;
+        text-align: center;
+        font-weight: bold;
+        font-size: 1.2rem;
+        letter-spacing: 0.5px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+        position: fixed;
+      } */
+    #controls {
+        background: #222;
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    /* #viewer {
+        flex: 1;
+        padding: 20px;
+        line-height: 1.7;
+        font-size: 1.1rem;
+        max-width: 900px;
+        margin: 20px auto;
+        background: #1a1d21;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+      } */
+    #progressContainer {
+        width: 100%;
+        background: #333;
+        height: 6px;
+        display: none;
+    }
+
+    #progressBar {
+        width: 0;
+        height: 100%;
+        background: #4cafef;
+        transition: width 0.3s ease;
+    }
+
+    button,
+    input[type="file"]::file-selector-button {
+        margin: 0 5px;
+        padding: 6px 12px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 0.9rem;
+        background: #4cafef;
+        color: white;
+        transition: background 0.2s;
+    }
+
+    button:hover,
+    input[type="file"]::file-selector-button:hover {
+        background: #379ed4;
+    }
+
+    .light {
+        background: #ffffff !important;
+        color: #000000 !important;
+    }
+
+    .light #viewer {
+        background: #f9f9f9 !important;
+        color: #000 !important;
+    }
+
+    #viewer img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 15px auto;
+    }
